@@ -1,4 +1,4 @@
-// swift-tools-version: 6.0
+// swift-tools-version: 6.4
 import PackageDescription
 
 let dependencies: [Target.Dependency] = [
@@ -25,6 +25,18 @@ let package = Package(
 //      .upToNextMajor(from: "602.0.0")),
   ],
   targets: [
+    // 2026 solutions
+    .executableTarget(
+        name: "AdventOfCode2026",
+        dependencies: dependencies,
+        resources: [.copy("Data")]
+    ),
+    .testTarget(
+        name: "AdventOfCode2026Tests",
+        dependencies: ["AdventOfCode2026"] + dependencies
+    ),
+
+
     // 2025 solutions
     .executableTarget(
         name: "AdventOfCode2025",
