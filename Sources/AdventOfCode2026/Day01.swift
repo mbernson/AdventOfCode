@@ -8,16 +8,19 @@ struct Day01: AdventDay {
     }
     
     func part1() -> Any {
-        input.mostCommonElements(count: 3).reduce(1, *)
+        input.mostCommonElements(count: 3, sortedBy: >).reduce(1, *)
     }
     
     func part2() -> Any {
-        0
+        input.mostCommonElements(count: 3, sortedBy: <).reduce(1, *)
     }
 }
 
 extension Array where Element == Int {
-    func mostCommonElements(count: Int) -> [Element] {
+    func mostCommonElements(
+        count: Int,
+        sortedBy areInIncreasingOrder: (Element, Element) -> Bool
+    ) -> [Element] {
         var counts: [Element : Int] = [:]
         for e in self {
             if let count = counts[e] {
@@ -27,6 +30,10 @@ extension Array where Element == Int {
             }
         }
 
-        return Array(counts.sorted(by: { lhs, rhs in lhs.value > rhs.value }).map(\.key).prefix(count))
+        return Array(
+            counts.sorted(by: { lhs, rhs in areInIncreasingOrder(lhs.value, rhs.value) })
+                .map(\.key)
+                .prefix(count)
+        )
     }
 }

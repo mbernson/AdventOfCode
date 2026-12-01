@@ -34,7 +34,7 @@ struct Day01Tests {
     }
 
     @Test func testPart2() {
-//        let challenge = Day00(data: testData)
-//        #expect(String(describing: challenge.part2()) == "32000")
+        let challenge = Day01(data: testData)
+        #expect(String(describing: challenge.part2()) == "193050")
     }
 }
