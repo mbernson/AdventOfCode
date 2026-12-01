@@ -1,0 +1,184 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:AdventOfCode}",
+            "name": "Debug IntcodeCli",
+            "target": "IntcodeCli",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug IntcodeCli"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:AdventOfCode}",
+            "name": "Release IntcodeCli",
+            "target": "IntcodeCli",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release IntcodeCli"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:AdventOfCode}",
+            "name": "Debug AdventOfCode2026",
+            "target": "AdventOfCode2026",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug AdventOfCode2026"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:AdventOfCode}",
+            "name": "Release AdventOfCode2026",
+            "target": "AdventOfCode2026",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release AdventOfCode2026"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:AdventOfCode}",
+            "name": "Debug AdventOfCode2025",
+            "target": "AdventOfCode2025",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug AdventOfCode2025"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:AdventOfCode}",
+            "name": "Release AdventOfCode2025",
+            "target": "AdventOfCode2025",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release AdventOfCode2025"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:AdventOfCode}",
+            "name": "Debug AdventOfCode2024",
+            "target": "AdventOfCode2024",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug AdventOfCode2024"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:AdventOfCode}",
+            "name": "Release AdventOfCode2024",
+            "target": "AdventOfCode2024",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release AdventOfCode2024"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:AdventOfCode}",
+            "name": "Debug Advent2023",
+            "target": "Advent2023",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug Advent2023"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:AdventOfCode}",
+            "name": "Release Advent2023",
+            "target": "Advent2023",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release Advent2023"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:AdventOfCode}",
+            "name": "Debug Advent2022",
+            "target": "Advent2022",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug Advent2022"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:AdventOfCode}",
+            "name": "Release Advent2022",
+            "target": "Advent2022",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release Advent2022"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:AdventOfCode}",
+            "name": "Debug Advent2021",
+            "target": "Advent2021",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug Advent2021"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:AdventOfCode}",
+            "name": "Release Advent2021",
+            "target": "Advent2021",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release Advent2021"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:AdventOfCode}",
+            "name": "Debug Advent2020",
+            "target": "Advent2020",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug Advent2020"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:AdventOfCode}",
+            "name": "Release Advent2020",
+            "target": "Advent2020",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release Advent2020"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:AdventOfCode}",
+            "name": "Debug Advent2019",
+            "target": "Advent2019",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug Advent2019"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:AdventOfCode}",
+            "name": "Release Advent2019",
+            "target": "Advent2019",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release Advent2019"
+        }
+    ]
+}
