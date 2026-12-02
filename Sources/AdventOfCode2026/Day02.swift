@@ -36,12 +36,11 @@ struct Day02: AdventDay {
         }
     }
 
-    func part1() -> Any {
-        let input = input
+    func solve(program: [Colour]) -> Int {
         var current = Colour.red
         var position = 0
 
-        for destination in input {
+        for destination in program {
             let distance = distance(from: current, to: destination)
             position += distance
             current = destination
@@ -49,8 +48,35 @@ struct Day02: AdventDay {
 
         return position
     }
-    
+
+    func part1() -> Any {
+        return solve(program: input)
+    }
+
+    func rearrange(program: [Colour]) -> [Colour] {
+        var current = Colour.red
+        var program = program
+        var rearranged: [Colour] = []
+
+        while !program.isEmpty {
+            let options = Set(program)
+            let furthest = options.max(by: {
+                distance(from: current, to: $0) < distance(from: current, to: $1)
+            })!
+            rearranged.append(furthest)
+            current = furthest
+            for index in program.indices {
+                if program[index] == furthest {
+                    program.remove(at: index)
+                    break
+                }
+            }
+        }
+
+        return rearranged
+    }
+
     func part2() -> Any {
-        return 0
+        return solve(program: rearrange(program: input))
     }
 }

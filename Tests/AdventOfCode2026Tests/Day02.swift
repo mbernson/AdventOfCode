@@ -26,4 +26,15 @@ struct Day02Tests {
         let challenge = Day02(data: input)
         #expect(String(describing: challenge.part1()) == result)
     }
+
+    @Test(arguments: zip(
+        ["rybryb", "vrvbvg"],
+        ["rrbbyy", "rvvvbg"]
+    ))
+    func testRearranging(programString: String, rearrangedString: String) {
+        let program = programString.compactMap(Day02.Colour.init)
+        let rearranged = rearrangedString.compactMap(Day02.Colour.init)
+        let challenge = Day02(data: testData)
+        #expect(challenge.rearrange(program: program) == rearranged)
+    }
 }
